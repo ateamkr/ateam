@@ -1,0 +1,18 @@
+window.ATEAM_DEFAULTS={
+  navAbout:'소개',navServices:'서비스',navWork:'포트폴리오',navProcess:'진행 방식',headerCta:'프로젝트 문의',heroEyebrow:'ONLINE BUSINESS PARTNER · A-TEAM',
+  heroTitle:'온라인의 복잡한 일,<br><em>에이특공대가</em> 함께합니다.',heroDesc:'쇼핑몰 운영부터 AI 자동화와 광고까지.<br>사장님은 사업에 집중하고, 반복 업무는 시스템에 맡기세요.',heroCta:'함께할 프로젝트 이야기하기',heroLink:'무엇을 도와드리나요?',proof1:'한 팀처럼 곁에서',proof2:'실행 파트너',
+  aboutKicker:'정직과 신뢰의 실행 파트너',aboutTitle:'좋은 아이디어가<br>매일의 <em>실행</em>이 되도록.',aboutLead:'온라인 시장에 안정적으로 자리 잡을 수 있도록, 에이특공대가 처음부터 끝까지 함께합니다.',aboutBody:'쇼핑몰을 만들고 운영하는 일부터 브랜드와 광고, 고객 응대와 반복 업무까지. 현장의 흐름을 이해하는 운영 경험에 AI 시스템을 더해, 작은 팀도 오래 지속할 수 있는 방식을 만듭니다.',aboutStat1:'한 팀처럼 소통하는<br>전담 운영 파트너',aboutStat2:'운영 경험으로 설계하는<br>실행 가능한 시스템',aboutStat3:'AI와 자동화로 만드는<br>지속 가능한 성장',
+  servicesTitle:'사업의 다음 단계를<br><em>함께 만듭니다.</em>',servicesLead:'전략에서 실행까지, 지금 필요한 것부터<br>차근차근 연결합니다.',
+  service1Title:'AI 시스템 구축',service1Desc:'매일 반복하는 업무를 찾아 AI 에이전트와 자동화 워크플로우로 연결합니다. 사람은 판단과 성장에 집중할 수 있도록 실무에 맞는 시스템을 설계합니다.',service1Tag1:'업무 진단',service1Tag2:'AI 에이전트',service1Tag3:'워크플로우',
+  service2Title:'콘텐츠 자동화',service2Desc:'블로그, 인스타그램, 유튜브 콘텐츠를 기획부터 제작·발행 관리까지. 브랜드 목소리를 살리면서 꾸준히 운영할 수 있는 흐름을 만듭니다.',service2Tag1:'블로그',service2Tag2:'Instagram',service2Tag3:'YouTube',
+  service3Title:'쇼핑몰 구축 · 운영',service3Desc:'온라인몰 구축, 리뉴얼, 상품 등록, 상세페이지와 운영 관리까지. 쇼핑몰의 처음과 그다음을 함께 챙깁니다.',service3Tag1:'쇼핑몰',service3Tag2:'브랜딩',service3Tag3:'운영 대행',
+  service4Title:'네이버 광고 대행',service4Desc:'검색 의도와 상품에 맞는 네이버 검색·쇼핑 광고를 기획하고 관리합니다. 지표를 살펴 예산과 소재를 꾸준히 개선합니다.',service4Tag1:'검색 광고',service4Tag2:'쇼핑 광고',service4Tag3:'성과 관리',
+  statementTitle:'도구를 더하는 데서 멈추지 않고<br>일이 <em>끝나는 흐름</em>을 만듭니다.',statementBody:'전문가가 직접 운영을 살피고, 필요한 곳에 시스템을 더합니다.<br>복잡한 온라인 업무를 한 곳에서 이어가세요.',statementButton:'우리 사업에 맞는 방법 찾기',
+  workTitle:'현장에서 쌓은<br><em>실행의 기록.</em>',workLead:'쇼핑몰, 제품, 콘텐츠의 여러 순간에<br>에이특공대가 함께했습니다.',work1Label:'COMMERCE · PRODUCT',work1Title:'상품이 잘 보이는 온라인 경험',work2Label:'BRANDING · CONTENT',work2Title:'브랜드의 이야기를 담은 콘텐츠',work3Label:'ONLINE STORE · GROWTH',work3Title:'운영을 이어가는 든든한 파트너',workCaption:'에이특공대가 소개한 온라인 비즈니스 운영 사례 이미지',
+  processTitle:'좋은 협업은<br><em>명확한 다음 단계</em>에서.',process1Title:'상황을 듣습니다',process1Desc:'현재 운영 방식과 목표, 가장 번거로운 일을 함께 정리합니다.',process2Title:'우선순위를 제안합니다',process2Desc:'빠르게 바꿀 수 있는 일과 장기적으로 구축할 시스템을 나눕니다.',process3Title:'직접 만들고 운영합니다',process3Desc:'합의한 범위부터 실행하고, 결과를 살펴 다음 개선으로 이어갑니다.',
+  offerTitle:'필요한 만큼,<br><em>함께할 방식으로.</em>',offerDesc:'업무 범위와 목표를 듣고 알맞은 진행 방식을 안내합니다. 광고비와 제작비는 상담 후 별도로 투명하게 안내드립니다.',offer1Title:'운영 파트너',offer1Desc:'쇼핑몰 관리, 상품 운영, 브랜드와 마케팅 업무를 함께합니다.',offer2Title:'AI 자동화 프로젝트',offer2Desc:'반복 업무 진단부터 AI 도구 연결, 현장 적용까지 진행합니다.',offer3Title:'광고 · 콘텐츠 운영',offer3Desc:'네이버 광고와 블로그·인스타·유튜브 운영을 연결합니다.',
+  faqTitle:'많이 묻는<br><em>질문.</em>',faqLead:'프로젝트에 대한 궁금한 점을<br>먼저 확인해 보세요.',faq1Question:'상담은 어떤 방식으로 진행되나요?',faq1Answer:'문의 내용을 확인한 뒤 전화나 이메일로 연락드려 현재 상황과 목표를 듣습니다. 이후 필요한 업무 범위와 진행 방향을 제안드립니다.',faq2Question:'쇼핑몰 운영 중간부터 맡길 수 있나요?',faq2Answer:'가능합니다. 현재 쇼핑몰과 운영 흐름을 먼저 살펴보고 상품 관리, 광고, 콘텐츠 등 필요한 업무부터 함께 정리합니다.',faq3Question:'AI 시스템이나 자동화 경험이 없어도 되나요?',faq3Answer:'네. 반복 업무와 사용 중인 도구부터 확인하고, 팀에서 실제로 사용할 수 있는 단계로 나누어 안내드립니다.',faq4Question:'네이버 광고비와 제작비는 어떻게 책정되나요?',faq4Answer:'광고비는 매체에 직접 충전하는 비용이며, 운영 대행 범위와 제작 항목은 상담 후 별도로 안내드립니다.',
+  contactTitle:'어떤 일을 함께<br><em>바꿔볼까요?</em>',contactDesc:'상황을 알려주시면 필요한 다음 단계를 함께 찾아보겠습니다.',phone:'010-7497-8182',email:'a-teams@naver.com',footerSummary:'온라인 비즈니스의 다음 단계를<br>함께 만드는 실행 파트너.',
+  instagramUrl:'https://www.instagram.com/',blogUrl:'https://blog.naver.com/',youtubeUrl:'https://www.youtube.com/',
+  images:{logo:'assets/a-team-logo.png',hero:'assets/hero-team.png',work1:'assets/work-01.jpg',work2:'assets/work-02.jpg',work3:'assets/work-03.jpg'}
+};
